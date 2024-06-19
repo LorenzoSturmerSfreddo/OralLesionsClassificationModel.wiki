@@ -4,8 +4,8 @@
 
 ## Documentação de projeto
 
-- [Tecnologias Utilizadas](https://github.com/LorenzoSturmerSfreddo/OralLesionsClassificationModel/wiki/Tecnologias_Utilizadas)
+- [Tecnologias Utilizadas](https://github.com/LorenzoSturmerSfreddo/OralLesionsClassificationModel/wiki/Tecnologias-Utilizadas)
 - [Requisitos](https://github.com/LorenzoSturmerSfreddo/OralLesionsClassificationModel/wiki/Requisitos)
-- [Arquitetura e Módulos do Sistema]()
-- [Fluxo de Dados e Processos]()
-- [Critérios de Aceitação de Resultados]()
+- [Arquitetura e Módulos do Sistema](https://github.com/LorenzoSturmerSfreddo/OralLesionsClassificationModel/wiki/Tecnologias-Utilizadas)
+- [Fluxo de Dados e Processos](https://github.com/LorenzoSturmerSfreddo/OralLesionsClassificationModel/wiki/Fluxo-de-Dados-e-Processos)
+- [Critérios de Aceitação de Resultados](https://github.com/LorenzoSturmerSfreddo/OralLesionsClassificationModel/wiki/Tecnologias-Utilizadas)
