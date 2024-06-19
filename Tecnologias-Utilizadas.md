@@ -1,4 +1,4 @@
-## Ferramentas e Frameworks:
+## Ferramentas e Frameworks
 - Google Colaboratory (Jupyter Notebook);
 - Python;
 - MatplotLib e Numpy;
@@ -8,7 +8,7 @@
 - IPython Display;
 - GradCam;
 
-## Arquiteturas:
+## Arquiteturas
 - Abaixo temos as três arquiteturas utilizadas nos modelos de Deep Learning, com o link para suas respectivas documentações:
     - [InceptionV3](https://keras.io/api/applications/inceptionv3/)
     - [ResNet50](https://keras.io/api/applications/resnet/)
