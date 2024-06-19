@@ -1,0 +1,10 @@
+- Google Colaboratory (Jupyter Notebook);
+- Python;
+- MatplotLib;
+- Numpy;
+- PIL;
+- TensorFlow;
+- Keras;
+- Scikit-Learn;
+- IPython Display;
+- GradCam;
