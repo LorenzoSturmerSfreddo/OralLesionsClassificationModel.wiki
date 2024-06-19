@@ -1,6 +1,6 @@
 # Oral Lesions Classification Model
 ## Objetivo:
-    - Desenvolver um modelo de Deep Learning para realizar a identificação e classificação de lesões orais fundamentais.
+- Desenvolver um modelo de Deep Learning para realizar a identificação e classificação de lesões orais fundamentais.
 
 ## Documentação de projeto
 
