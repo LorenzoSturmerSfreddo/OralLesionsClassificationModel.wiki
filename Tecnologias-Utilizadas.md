@@ -53,3 +53,27 @@ Mais informações sobre Python [aqui](https://docs.python.org/3/).
     - [InceptionV3](https://keras.io/api/applications/inceptionv3/)
     - [ResNet50](https://keras.io/api/applications/resnet/)
     - [MobileNet](https://keras.io/api/applications/mobilenet/)
+
+## Métodos Utilizados
+
+- Batch Normalization:
+
+    - Batch Normalization é um método de reparametrização adaptativa, aplicada em redes neurais muito profundas, de acordo com Goodfellow et al. (2016). Este método busca normalizar a entrada de todas as camadas, mantendo a consistência nas ativações durante o treinamento. Neste caso, realizamos o congelamento das camadas pré-treinadas, e mantemos apenas as camadas de Batch Normalization treináveis. Isto faz com que não pare o treinamento mesmo enquanto ocorre a normalização. Esta técnica busca aumentar a velocidade do treinamento e a estabilidade da rede, assim como facilita nossas decisões de hiperparâmetros. Além disso, reduz a probabilidade da ocorrência de overfitting, a adaptação exagerada do modelo ao banco de dados, fazendo com que o modelo comece a analisar ruídos ao em vez de aprender os padrões gerais do conjunto.
+
+- Pooling
+
+    ![image](https://github.com/LorenzoSturmerSfreddo/OralLesionsClassificationModel/assets/114198939/f91ed323-d34e-489e-b94c-a570c9e4b8e3)
+
+    - De forma geral, como vemos acima, podemos dividir uma camada da CNN em três estágios: estágio de Convolução, estágio de Detecção e o estágio de Pooling. Neste projeto, foi aplicado, também, uma operação de pooling médio global à última camada de saída da rede, para reduzir dimensionalidade e criar um vetor de características. Esta operação é muito utilizada em CNNs e consiste em alterar as saídas da rede em pontos específicos para um sumário estatístico de saídas próximas. Foi escolhido a operação de Average Pooling, onde é calculada a média das saídas próximas, por ser menos propensa a reter detalhes muito específicos, ajudando a manter uma visão mais geral das características.
+
+- Dropout
+
+    - Outra técnica, utilizada para evitar o overfitting do modelo, foi o Dropout. Esta técnica de regularização consiste em eliminar neurônios durante o treinamento, definindo suas ativações como “0”. Foi utilizada uma probabilidade de desligamento de 0.1, ou 10%, fazendo com que a cada iteração sejam treinados diferentes subconjuntos de neurônios, impedindo que exista uma dependência de vizinhanças.
+
+- Ativação de Camadas Densas
+
+    - Para a ativação das camadas densas, camadas onde cada neurônio recebe como entrada as saídas de todos os neurônios da camada anterior, foi utilizado a função de ativação ReLU. A Rectified Linear Unit é uma das funções de ativação mais amplamente usadas em redes neurais. É definida pela equação 𝑓(𝑥)=𝑚𝑎𝑥 (0,𝑥), sendo uma função linear para valores de saída positivas e zero para valores negativos. Esta, também, ajuda a mitigar o problema de Vanishing Gradient, quando os gradientes se tornam muito pequenos, que pode ocorrer com funções de ativação saturadas. Por sua simplicidade, esta é computacionalmente mais eficiente que as demais funções de ativação. Nesta, o “𝑥” representa a entrada da função, no nosso caso é o output linear das operações efetuadas nas camadas que precedem nossas camadas densas.
+
+- Transfer Learning
+
+    - De acordo com Goodfellow et al. (2016), Transfer Learning é quando os resultados dos pesos do treinamento de uma rede são utilizados como ponto inicial de outra rede. Esta ferramenta é utilizada quando temos o mesmo input, neste caso imagens a serem classificadas, porém temos um objetivo diferente, neste caso classes específicas a serem classificadas. Foi utilizado os pesos pré-treinados da ImageNet, um enorme banco de dados com milhões de imagens separadas em mais de 20.000 classes distintas. Com isso damos para a nossa rede parâmetros previamente definidos pela análise e classificação de milhões de imagens, economizando tempo e recursos. Esta também nos dá uma melhora de performance mesmo possuindo um banco de dados limitado. Um modelo ser treinado em um grande conjunto de dados como o ImageNet, significa que os pesos aprendidos representam o conhecimento incorporado sobre características e padrões presentes nas imagens, isso inclui a detecção de bordas, texturas, formas e outros atributos visuais.
