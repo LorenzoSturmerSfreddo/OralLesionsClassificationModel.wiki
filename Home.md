@@ -1,6 +1,6 @@
 # Oral Lesions Classification Model
 ## Objetivo
-Desenvolver um modelo de Deep Learning para realizar a identificação e classificação de lesões orais fundamentais. CNNs são uma categoria especializada de redes neurais profundas projetadas para processar dados em forma de grade, com foco particular em imagens e séries temporais. Elas se destacam por suas camadas de convolução e pooling, que permitem a extração de recursos relevantes e a detecção de padrões complexos. Além disso, o uso de algoritmos de otimização desempenham um papel fundamental no treinamento dessas redes, permitindo o ajuste dos pesos para a minimização da função de perda.
+CNNs são uma categoria especializada de redes neurais profundas projetadas para processar dados em forma de grade, com foco particular em imagens e séries temporais. Elas se destacam por suas camadas de convolução e pooling, que permitem a extração de recursos relevantes e a detecção de padrões complexos. Além disso, o uso de algoritmos de otimização desempenham um papel fundamental no treinamento dessas redes, permitindo o ajuste dos pesos para a minimização da função de perda. O objetivo deste projeto é desenvolver um modelo de Deep Learning para realizar a identificação e classificação de lesões orais fundamentais.
 
 ## Documentação de projeto
 
