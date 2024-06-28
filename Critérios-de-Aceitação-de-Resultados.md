@@ -12,12 +12,12 @@
 ## Métricas de Avaliação
 - Para as métricas de avaliação de desempenho da rede, foram utilizados os mesmos da pesquisa anterior, sendo eles: acurácia (Equação (1)), precisão (Equação (2)), sensibilidade (Equação (3)), especificidade (Equação (4)) e F1-Score (Equação (5)). Para que possa ser possível realizar estes cálculos, são necessários alguns valores obtidos através da matriz de confusão, sendo eles: real positivo (TP), real negativo (TN), falso positivo (FP) e falso negativo (FN). De acordo com Gomez et al, as equações são:
 
-1. 𝑎𝑐𝑢𝑟á𝑐𝑖𝑎=𝑇𝑃+𝑇𝑁𝑇𝑃+𝑇𝑁+𝐹𝑃+𝐹𝑁
+1. 𝑎𝑐𝑢𝑟á𝑐𝑖𝑎 = (𝑇𝑃+𝑇𝑁)/(𝑇𝑃+𝑇𝑁+𝐹𝑃+𝐹𝑁)
 
-2. 𝑝𝑟𝑒𝑐𝑖𝑠ã𝑜=𝑇𝑃𝑇𝑃+𝐹𝑃
+2. 𝑝𝑟𝑒𝑐𝑖𝑠ã𝑜 = 𝑇𝑃/(𝑇𝑃+𝐹𝑃)
 
-3. 𝑠𝑒𝑛𝑠𝑖𝑏𝑖𝑙𝑖𝑑𝑎𝑑𝑒=𝑇𝑃𝑇𝑃+𝐹𝑁
+3. 𝑠𝑒𝑛𝑠𝑖𝑏𝑖𝑙𝑖𝑑𝑎𝑑𝑒 = 𝑇𝑃/(𝑇𝑃+𝐹𝑁)
 
-4. 𝑒𝑠𝑝𝑒𝑐𝑖𝑓𝑖𝑐𝑖𝑑𝑎𝑑𝑒=𝑇𝑁𝑇𝑁+𝐹𝑃
+4. 𝑒𝑠𝑝𝑒𝑐𝑖𝑓𝑖𝑐𝑖𝑑𝑎𝑑𝑒 = 𝑇𝑁/(𝑇𝑁+𝐹𝑃)
 
-5. 𝑓1𝑠𝑐𝑜𝑟𝑒=2𝑥(𝑝𝑟𝑒𝑐𝑖𝑠ã𝑜 𝑥 𝑠𝑒𝑛𝑠𝑖𝑏𝑖𝑙𝑖𝑑𝑎𝑑𝑒𝑝𝑟𝑒𝑐𝑖𝑠ã𝑜+𝑠𝑛𝑠𝑖𝑏𝑖𝑙𝑖𝑑𝑎𝑑𝑒)
+5. 𝑓1𝑠𝑐𝑜𝑟𝑒 = 2𝑥((𝑝𝑟𝑒𝑐𝑖𝑠ã𝑜 𝑥 𝑠𝑒𝑛𝑠𝑖𝑏𝑖𝑙𝑖𝑑𝑎𝑑𝑒)/(𝑝𝑟𝑒𝑐𝑖𝑠ã𝑜+𝑠𝑛𝑠𝑖𝑏𝑖𝑙𝑖𝑑𝑎𝑑𝑒))
