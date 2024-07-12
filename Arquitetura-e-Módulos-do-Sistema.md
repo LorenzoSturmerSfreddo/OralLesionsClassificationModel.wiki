@@ -144,12 +144,15 @@ Neste terceiro bloco temos a configuração de desempenho de treinamento e de va
 Neste bloco temos todos os modelos de cada uma das arquiteturas, com seus parâmetros configurados. Para alternar entre cada uma delas, basta alterar a variável `CNN_ARCHITECTURE`, simplificando nosso desenvolvimento.
 
 ## Compilação
-
+    
+    keras.optimizers.Adam(
+        learning_rate=0.000001
+        )
     model.compile(optimizer='adam',
                   loss=tf.keras.losses.SparseCategoricalCrossentropy(),
                   metrics=['accuracy'])
 
-Aqui temos o bloco de compilação do nosso modelo, com suas configurações de otimizados, loss e métrica a ser utilizada pela rede em sí.
+Aqui temos o bloco de compilação do nosso modelo, com suas configurações de otimizados, loss e métrica a ser utilizada pela rede em sí. Também temos a configuração da taxa de aprendizado da rede, mesmo essa sendo alterada ao longo das épocas pelo otimizador Adam.
 
 ## Treinamento da Rede
 
